@@ -1,7 +1,7 @@
 {
   "team": "nexus-detection-squad",
   "corpus": "A",
-  "generated_at": "2026-09-17T14:51:31.159262+00:00",
+  "generated_at": "2026-12-26T06:38:44.554940+00:00",
   "system_notes": "Three-tier product: backend (DuckDB, deterministic metrics + detection + standards) -> ai/ml (trust-reconciled diagnosis, typed prescriptions, replay verification, gap authoring). Metric computation is deterministic SQL only (Golden Rule 1); quality is segmented by judge_version (Golden Rule 3); coverage and calibration are computed, not assumed.",
   "metrics": [
     {
